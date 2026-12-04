@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "COF Bid Autofill - Fast",
+  "version": "2.0.0",
+  "description": "Fast timer-triggered COF bid autofill for a fixed SAP UI5 bidding page.",
+  "permissions": ["storage", "activeTab", "tabs"],
+  "action": {
+    "default_title": "COF Bid Autofill - Fast",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+  {
+    "matches": [
+      "https://rise.eye2serve.com:8443/*"
+    ],
+    "js": [
+      "content.js"
+    ],
+    "run_at": "document_idle"
+  },
+  {
+    "matches": [
+      "https://rise.eye2serve.com:8443/*"
+    ],
+    "js": [
+      "pageBridge.js"
+    ],
+    "run_at": "document_idle",
+    "world": "MAIN"
+  }
+]
+}

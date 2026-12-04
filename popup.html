@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+body{font-family:Arial,sans-serif;width:400px;margin:14px;color:#222}
+h2{margin:0 0 8px}.small{font-size:12px;color:#666;margin-bottom:10px}
+textarea{width:100%;height:150px;box-sizing:border-box;font-family:Consolas,monospace}
+button{margin:9px 6px 9px 0;padding:9px 12px;border:0;border-radius:6px;background:#1463d9;color:#fff;cursor:pointer}
+button.gray{background:#666} label{display:block;font-size:13px;margin:7px 0}
+#status{font-size:12px;background:#f3f3f3;padding:8px;border-radius:5px;white-space:pre-wrap}
+</style></head>
+<body>
+<h2>COF Bid Autofill — Fast</h2>
+<div class="small">Enter one COF_ORDER_ID per line. Bid amount = freight - floor(2% of freight).</div>
+<textarea id="bids" aria-label="COF order IDs, one per line" placeholder="5576497222&#10;5576579570"></textarea>
+<label><input id="enabled" type="checkbox"> Enable timer-triggered automation</label>
+<label><input id="autoSubmit" type="checkbox"> Automatically click Save after filling</label>
+<button id="save">Save configuration</button>
+<button id="test" class="gray">Run test now</button>
+<div id="status">Loading</div>
+<script src="popup.js"></script>
+</body></html>
